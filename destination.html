@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Destinations - Sundarban Trails</title>
+  <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+  <header>
+    <div class='nav-container'>
+      <div class='logo'><a href='index.html'>Sundarban Trails</a></div>
+      <nav>
+        <ul>
+          <li><a href='index.html'>Home</a></li>
+          <li><a href='about.html'>About</a></li>
+          <li><a href='destination.html' class='active'>Destinations</a></li>
+          <li><a href='package.html'>Packages & Pricing</a></li>
+          <li><a href='booking.html'>Booking</a></li>
+          <li><a href='contact.html'>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class='container'>
+    <div class='breadcrumbs'>
+      <a href='index.html'>Home</a> &gt; <span>Destinations</span>
+    </div>
+
+    <h2>Destinations &amp; Packages</h2>
+
+    <div class='filter-box'>
+      <div>
+        <label for='regionFilter'>Filter by Region: </label>
+        <select id='regionFilter' class='form-control' style='width: auto; display: inline-block;'>
+          <option value='all'>All Regions</option>
+          <option value='coastal'>Coastal</option>
+          <option value='hills'>Hills</option>
+          <option value='northeast'>Northeast</option>
+        </select>
+      </div>
+
+      <div>
+        <label for='priceFilter'>Max Price: </label>
+        <input type='range' id='priceFilter' min='4000' max='15000' step='500' value='15000'>
+        <span id='priceDisplay' style='font-weight: bold; color: var(--primary-color);'>BDT 15000</span>
+      </div>
+    </div>
+
+    <div class='grid'>
+      <div class='card destination-card' data-region='coastal' data-price='9500'>
+        <img src='images/sundarbans.jpg' alt='Sundarbans Forest'>
+        <div class='card-body'>
+          <h3>Sundarbans Safari</h3>
+          <p>Region: Coastal | 3 Days / 2 Nights</p>
+          <p>Base BDT 7700 + AC Bus BDT 1800.</p>
+          <p><strong>Package Total: BDT 9500</strong></p>
+          <a href='destination-details.html?dest=sundarban' class='btn btn-green'>View Itinerary</a>
+        </div>
+      </div>
+
+      <div class='card destination-card' data-region='coastal' data-price='7500'>
+        <img src='images/coxsbazar.jpg' alt='Coxs Bazar Beach'>
+        <div class='card-body'>
+          <h3>Coxs Bazar Trip</h3>
+          <p>Region: Coastal | 3 Days / 2 Nights</p>
+          <p>Base BDT 5300 + AC Bus BDT 2200.</p>
+          <p><strong>Package Total: BDT 7500</strong></p>
+          <a href='destination-details.html?dest=coxsbazar' class='btn btn-green'>View Itinerary</a>
+        </div>
+      </div>
+
+      <div class='card destination-card' data-region='northeast' data-price='6000'>
+        <img src='images/sylhet.jpg' alt='Sylhet Sreemangal and Jaflong'>
+        <div class='card-body'>
+          <h3>Sylhet Sreemangal and Jaflong Tour</h3>
+          <p>Region: Northeast | 2 Days / 1 Night</p>
+          <p>Base BDT 4500 + AC Bus BDT 1500.</p>
+          <p><strong>Package Total: BDT 6000</strong></p>
+          <a href='destination-details.html?dest=sylhet' class='btn btn-green'>View Itinerary</a>
+        </div>
+      </div>
+
+      <div class='card destination-card' data-region='hills' data-price='8500'>
+        <img src='images/bandarban.jpg' alt='Bandarban Hills'>
+        <div class='card-body'>
+          <h3>Bandarban Hills</h3>
+          <p>Region: Hills | 3 Days / 2 Nights</p>
+          <p>Base BDT 6900 + AC Bus BDT 1600.</p>
+          <p><strong>Package Total: BDT 8500</strong></p>
+          <a href='destination-details.html?dest=bandarban' class='btn btn-green'>View Itinerary</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <button id='topBtn'>Top</button>
+
+  <footer>
+    <p>Sundarban Trails 2026. Daffodil International University CIS Lab Project.</p>
+  </footer>
+  <script src='app.js'></script>
+</body>
+</html>

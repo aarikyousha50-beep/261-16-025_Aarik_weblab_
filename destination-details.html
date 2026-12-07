@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Destination Details - Sundarban Trails</title>
+  <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+  <header>
+    <div class='nav-container'>
+      <div class='logo'><a href='index.html'>Sundarban Trails</a></div>
+      <nav>
+        <ul>
+          <li><a href='index.html'>Home</a></li>
+          <li><a href='about.html'>About</a></li>
+          <li><a href='destination.html' class='active'>Destinations</a></li>
+          <li><a href='package.html'>Packages & Pricing</a></li>
+          <li><a href='booking.html'>Booking</a></li>
+          <li><a href='contact.html'>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class='container'>
+    <div class='breadcrumbs'>
+      <a href='index.html'>Home</a> &gt; <a href='destination.html'>Destinations</a> &gt; <span>Itinerary</span>
+    </div>
+
+    <!-- Quick Switcher Tabs -->
+    <div style='display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap;'>
+      <button class='btn btn-green' onclick='showItinerary("sundarban")'>Sundarbans (3D/2N)</button>
+      <button class='btn btn-green' onclick='showItinerary("coxsbazar")'>Cox's Bazar (3D/2N)</button>
+      <button class='btn btn-green' onclick='showItinerary("sylhet")'>Sylhet Sreemangal &amp; Jaflong (2D/1N)</button>
+      <button class='btn btn-green' onclick='showItinerary("bandarban")'>Bandarban Hills (3D/2N)</button>
+    </div>
+
+    <!-- 1. Sundarbans Details -->
+    <div id='view-sundarban' class='itinerary-section' style='background: #fff; padding: 25px; border: 1px solid #ddd; border-radius: 6px;'>
+      <h2 style='color: var(--primary-color);'>Sundarbans Mangrove Safari (3 Days / 2 Nights)</h2>
+      <p style='color: #666; margin-bottom: 20px;'><strong>Route:</strong> Dhaka &rarr; Khulna / Mongla Port &rarr; Kotka &rarr; Jamtola &rarr; Karamjal</p>
+
+      <h3 style='color: var(--primary-color);'>Day 1: Mongla Ghat Boarding &amp; River Cruise</h3>
+      <p style='margin-bottom: 15px;'>Depart Dhaka via AC Bus or Night Train to Khulna. Arrive at Mongla Port at 8:00 AM and board the dedicated river cruiser. Fresh breakfast served on the ship deck while obtaining Forest Department permits and armed guards at Chandpai. Sail deep into the river channels towards Kotka Wildlife Sanctuary. Evening canal cruise on silent wooden country boats.</p>
+
+      <h3 style='color: var(--primary-color);'>Day 2: Kotka Sanctuary, Jamtola Beach &amp; Watchtower</h3>
+      <p style='margin-bottom: 15px;'>Dawn boat ride through mist-covered narrow creeks for wildlife and kingfisher bird tracking. Forest hike with guides to the secluded Jamtola Sea Beach and deer observation point. Climb the Kotka watchtower for panoramic mangrove canopy views. Evening barbecue dinner on the cruiser anchored near Harbaria.</p>
+
+      <h3 style='color: var(--primary-color);'>Day 3: Karamjal Breeding Center &amp; Return Journey</h3>
+      <p style='margin-bottom: 15px;'>Cruise toward Karamjal Eco Park. Guided boardwalk tour to inspect the saltwater crocodile breeding project and spotted deer trail. Cruiser returns to Mongla Port by 4:00 PM. Board the scheduled bus or train back to Dhaka.</p>
+
+      <div style='margin-top: 20px;'>
+        <a href='booking.html' class='btn'>Book Sundarbans Safari</a>
+      </div>
+    </div>
+
+    <!-- 2. Cox's Bazar Details -->
+    <div id='view-coxsbazar' class='itinerary-section' style='display: none; background: #fff; padding: 25px; border: 1px solid #ddd; border-radius: 6px;'>
+      <h2 style='color: var(--primary-color);'>Cox's Bazar Coastal Escape (3 Days / 2 Nights)</h2>
+      <p style='color: #666; margin-bottom: 20px;'><strong>Route:</strong> Dhaka &rarr; Cox's Bazar &rarr; Marine Drive &rarr; Inani &rarr; Himchari &rarr; Moheshkhali</p>
+
+      <h3 style='color: var(--primary-color);'>Day 1: Arrival, Kolatoli &amp; Laboni Beach Sunset</h3>
+      <p style='margin-bottom: 15px;'>Morning arrival at Cox's Bazar via AC Bus or Cox's Bazar Express Train. Hotel check-in at Kolatoli beach area and rest. Afternoon leisure walking across Laboni Beach and local Burmese market shopping. Sunset viewing at Sugandha beach point followed by fresh seafood dinner.</p>
+
+      <h3 style='color: var(--primary-color);'>Day 2: Marine Drive Safari, Himchari &amp; Inani Coral Beach</h3>
+      <p style='margin-bottom: 15px;'>Post-breakfast scenic open-roof Chander Gari (Jeep) ride along the world-famous Marine Drive roadway. Climb Himchari hill point for sea viewpoints and visit Himchari national park. Proceed to Inani Beach to explore dead coral stones and clear waters. Evening relaxation at Patuartek beach.</p>
+
+      <h3 style='color: var(--primary-color);'>Day 3: Moheshkhali Island Boat Tour &amp; Return</h3>
+      <p style='margin-bottom: 15px;'>Morning speedboat ride from Cox's Bazar jetty to Moheshkhali island. Visit the historic Adinath Temple atop Mainak Hill and local betel-leaf plantations. Return to town by afternoon for luggage pickup and evening departure bus/train to Dhaka.</p>
+
+      <div style='margin-top: 20px;'>
+        <a href='booking.html' class='btn'>Book Cox's Bazar Trip</a>
+      </div>
+    </div>
+
+    <!-- 3. Sylhet Sreemangal and Jaflong Details -->
+    <div id='view-sylhet' class='itinerary-section' style='display: none; background: #fff; padding: 25px; border: 1px solid #ddd; border-radius: 6px;'>
+      <h2 style='color: var(--primary-color);'>Sylhet Sreemangal &amp; Jaflong Tour (2 Days / 1 Night)</h2>
+      <p style='color: #666; margin-bottom: 20px;'><strong>Route:</strong> Dhaka &rarr; Sreemangal &rarr; Lawachara &rarr; Sylhet City &rarr; Jaflong &rarr; Lalakhal</p>
+
+      <h3 style='color: var(--primary-color);'>Day 1: Sreemangal Tea Gardens &amp; Lawachara Rainforest</h3>
+      <p style='margin-bottom: 15px;'>Morning departure from Dhaka to Sreemangal by Parabat Express Train or AC Bus. Visit undulating tea estates and taste the authentic Seven-Layer tea. Guided trek inside Lawachara National Park to see rare Hoolock Gibbons. Afternoon drive to Sylhet city, visit Hazrat Shah Jalal Mazar Sharif, and hotel check-in.</p>
+
+      <h3 style='color: var(--primary-color);'>Day 2: Jaflong Zero Point, Dawki River &amp; Return</h3>
+      <p style='margin-bottom: 15px;'>Early morning drive via microbus or local 4x4 to Jaflong. Engine boat ride across the crystal-clear Piyain River under the Indian Dawki suspension bridge. Walk through the Khasia tribal village and betel nut groves. Stop at Tamabil land border point. Afternoon departure back to Dhaka.</p>
+
+      <div style='margin-top: 20px;'>
+        <a href='booking.html' class='btn'>Book Sylhet Tour</a>
+      </div>
+    </div>
+
+    <!-- 4. Bandarban Hills Details -->
+    <div id='view-bandarban' class='itinerary-section' style='display: none; background: #fff; padding: 25px; border: 1px solid #ddd; border-radius: 6px;'>
+      <h2 style='color: var(--primary-color);'>Bandarban Cloud Peaks &amp; Hill Trek (3 Days / 2 Nights)</h2>
+      <p style='color: #666; margin-bottom: 20px;'><strong>Route:</strong> Dhaka &rarr; Bandarban Town &rarr; Nilgiri &rarr; Chimbuk &rarr; Nafakhum / Shoilo Propat</p>
+
+      <h3 style='color: var(--primary-color);'>Day 1: Arrival &amp; Golden Temple (Buddha Dhatu Jadi)</h3>
+      <p style='margin-bottom: 15px;'>Arrival in Bandarban town via AC Bus or Train to Chattogram followed by local connection. Hotel check-in and fresh up. Afternoon visit to the Golden Temple on Pulpara hill and scenic sunset at Meghla Tourist Complex lake with ropeway cable ride.</p>
+
+      <h3 style='color: var(--primary-color);'>Day 2: Nilgiri Cloud Station &amp; Chimbuk Hill Jeep Safari</h3>
+      <p style='margin-bottom: 15px;'>Full-day 4x4 Chander Gari safari driving up into the clouds. Ascend to Nilgiri Hill Resort (2,200 ft above sea level) for ocean-of-clouds viewing. On the return path, stop at Chimbuk Hill point and explore tribal Bawm village settlements and Shoilo Propat mountain cascade.</p>
+
+      <h3 style='color: var(--primary-color);'>Day 3: Nilachal Sunset Point &amp; Return</h3>
+      <p style='margin-bottom: 15px;'>Morning trip to Nilachal (Tiger Hill) for a 360-degree overlook across the entire Bandarban landscape. Visit local handloom fabric shops in town for traditional tribal garments and hill honey. Board evening AC bus back to Dhaka.</p>
+
+      <div style='margin-top: 20px;'>
+        <a href='booking.html' class='btn'>Book Bandarban Hills</a>
+      </div>
+    </div>
+  </main>
+
+  <button id='topBtn'>Top</button>
+
+  <footer>
+    <p>Sundarban Trails 2026. Daffodil International University CIS Lab Project.</p>
+  </footer>
+
+  <script src='app.js'></script>
+  <script>
+    function showItinerary(target) {
+      var sections = document.getElementsByClassName('itinerary-section');
+      for (var i = 0; i < sections.length; i++) {
+        sections[i].style.display = 'none';
+      }
+      var activeEl = document.getElementById('view-' + target);
+      if (activeEl) {
+        activeEl.style.display = 'block';
+      }
+    }
+
+    // Auto-detect destination parameter from URL (e.g. ?dest=sylhet)
+    var params = new URLSearchParams(window.location.search);
+    var selected = params.get('dest');
+    if (selected) {
+      showItinerary(selected);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Contact Us - Sundarban Trails</title>
+  <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+  <header>
+    <div class='nav-container'>
+      <div class='logo'><a href='index.html'>Sundarban Trails</a></div>
+      <nav>
+        <ul>
+          <li><a href='index.html'>Home</a></li>
+          <li><a href='about.html'>About</a></li>
+          <li><a href='destination.html'>Destinations</a></li>
+          <li><a href='package.html'>Packages & Pricing</a></li>
+          <li><a href='booking.html'>Booking</a></li>
+          <li><a href='contact.html' class='active'>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class='container'>
+    <div class='breadcrumbs'>
+      <a href='index.html'>Home</a> &gt; <span>Contact</span>
+    </div>
+
+    <div class='grid' style='grid-template-columns: 1fr 1fr;'>
+      <div>
+        <h2>Agency Contact Details</h2>
+        <p style='margin-top: 10px;'>Reach out to our agency office for group package reservations or customized tour routes.</p>
+        <p style='margin-top: 12px;'><strong>Office:</strong> Sundarban Tower, Mirpur 14, Dhaka, Bangladesh</p>
+        <p style='margin-top: 8px;'><strong>Hotline:</strong> 01385689458</p>
+        <p style='margin-top: 8px;'><strong>Email:</strong> info@sundarbantrails.com</p>
+        <p style='margin-top: 8px;'><strong>Hours:</strong> Saturday to Thursday, 9:00 AM - 8:00 PM</p>
+      </div>
+
+      <div class='form-box' style='max-width: 100%; margin: 0;'>
+        <h3>Send Inquiry</h3>
+        <form id='contactForm'>
+          <div class='form-group'>
+            <label for='cName'>Name</label>
+            <input type='text' id='cName' class='form-control' required>
+          </div>
+          <div class='form-group'>
+            <label for='cEmail'>Email</label>
+            <input type='email' id='cEmail' class='form-control' required>
+          </div>
+          <div class='form-group'>
+            <label for='cSubject'>Subject</label>
+            <input type='text' id='cSubject' class='form-control' required>
+          </div>
+          <div class='form-group'>
+            <label for='cMsg'>Message</label>
+            <textarea id='cMsg' class='form-control' rows='3' required></textarea>
+          </div>
+          <button type='submit' class='btn'>Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <section style='margin-top: 40px;'>
+      <h2 style='text-align: center; margin-bottom: 20px;'>Frequently Asked Questions</h2>
+      <div style='max-width: 700px; margin: auto;'>
+        <div class='accordion-item'>
+          <div class='accordion-title'>Are meals included in the tour packages? <span>+</span></div>
+          <div class='accordion-desc'>Yes, full buffet meals are included on the Sundarbans ship and Sylhet packages, while complimentary breakfast is included for Coxs Bazar hotel stays.</div>
+        </div>
+        <div class='accordion-item'>
+          <div class='accordion-title'>How does the group discount policy work? <span>+</span></div>
+          <div class='accordion-desc'>Any group booking of 5 or more travelers automatically receives a 10% discount off the calculated subtotal during checkout.</div>
+        </div>
+        <div class='accordion-item'>
+          <div class='accordion-title'>Can we choose train or non-AC buses? <span>+</span></div>
+          <div class='accordion-desc'>Yes, on our booking page you can select train or non-AC bus transport to lower the total package price to fit your budget.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id='topBtn'>Top</button>
+
+  <footer>
+    <p>Sundarban Trails 2026. Daffodil International University CIS Lab Project.</p>
+  </footer>
+  <script src='app.js'></script>
+</body>
+</html>

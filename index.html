@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Home - Sundarban Trails</title>
+  <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+  <header>
+    <div class='nav-container'>
+      <div class='logo'><a href='index.html'>Sundarban Trails</a></div>
+      <nav>
+        <ul>
+          <li><a href='index.html' class='active'>Home</a></li>
+          <li><a href='about.html'>About</a></li>
+          <li><a href='destination.html'>Destinations</a></li>
+          <li><a href='package.html'>Packages & Pricing</a></li>
+          <li><a href='booking.html'>Booking</a></li>
+          <li><a href='contact.html'>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class='slider-container'>
+      <div class='slide active' style='background-image: url(images/sundarbans.jpg);'>
+        <div class='slide-box'>
+          <h2>Sundarbans Mangrove Forest</h2>
+          <p>Experience the wildlife and quiet rivers of Bangladesh.</p>
+          <a href='booking.html' class='btn'>Book Now</a>
+        </div>
+      </div>
+      <div class='slide' style='background-image: url(images/coxsbazar.jpg);'>
+        <div class='slide-box'>
+          <h2>Coxs Bazar Sea Beach</h2>
+          <p>Relax beside the longest natural sandy sea beach in the world.</p>
+          <a href='booking.html' class='btn'>Book Now</a>
+        </div>
+      </div>
+      <div class='slide' style='background-image: url(images/sylhet.jpg);'>
+        <div class='slide-box'>
+          <h2>Sylhet Sreemangal &amp; Jaflong</h2>
+          <p>Explore the green tea hills, waterfalls, and fresh swamp forests.</p>
+          <a href='booking.html' class='btn'>Book Now</a>
+        </div>
+      </div>
+      <button class='slider-btn prev' id='prevBtn'>&#10094;</button>
+      <button class='slider-btn next' id='nextBtn'>&#10095;</button>
+    </section>
+
+    <section class='container' style='text-align: center;'>
+      <h2>Welcome to Sundarban Trails</h2>
+      <p style='margin-top: 10px;'>We are a premier tour agency providing flexible holiday trips across Bangladesh.</p>
+    </section>
+
+    <section class='container'>
+      <h2 style='text-align: center; margin-bottom: 20px;'>Featured Tour Package</h2>
+      <div class='card' style='max-width: 700px; margin: auto;'>
+        <img src='images/sundarbans.jpg' alt='Sundarbans River Boat'>
+        <div class='card-body'>
+          <h3>Sundarbans 3 Days Safari</h3>
+          <p>Full river cruise, food on ship, forest permit, and guided walks inside Kotka sanctuary.</p>
+          <p><strong>Package Base: BDT 7700 | AC Bus: BDT 1800</strong></p>
+          <div style='margin-top: 15px;'>
+            <a href='destination-details.html' class='btn btn-green'>View Itinerary</a>
+            <a href='booking.html' class='btn'>Book Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id='topBtn'>Top</button>
+
+  <footer>
+    <p>Sundarban Trails 2026. Daffodil International University CIS Lab Project.</p>
+  </footer>
+  <script src='app.js'></script>
+</body>
+</html>
